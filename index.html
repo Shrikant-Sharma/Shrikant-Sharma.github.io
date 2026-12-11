@@ -995,7 +995,7 @@
     <div class="principle reveal">
       <div class="num">Clinical Trial Intelligence System</div>
       <h3>I expected the LLM to be the hard part. It was the checking.</h3>
-      <p>The assistant answers from 484 trial registry records with citations, behind a release gate run by GitHub Actions: 150 offline checks, retrieval limits on a 70-question set and fingerprints that fail stale results. I withheld a release after 5 answer evaluations exposed the same inclusion-versus-exclusion error each time, despite higher overall answer coverage.</p>
+      <p>The assistant answers from 484 trial registry records with citations, behind a release gate run by GitHub Actions: 169 offline checks, retrieval limits on a 70-question set, a 14-item prompt-injection test and fingerprints that fail stale results. I withheld a release after 5 answer evaluations exposed the same inclusion-versus-exclusion error each time, despite higher overall answer coverage.</p>
     </div>
     <div class="principle reveal">
       <div class="num">Patient Risk Stratification Pipeline</div>
@@ -1025,7 +1025,8 @@
       <h3>Clinical Trial Intelligence System</h3>
       <ul class="bullets">
         <li>Deployed a LangGraph and Streamlit assistant that answers from 484 trial registry records with citations. Over 5 Amazon Bedrock runs it passed 39–41 of 50 answerable prompts, with no wrong answer and no failed refusal on 20 prompts.</li>
-        <li>Built a release gate run by GitHub Actions: 150 offline checks, retrieval limits on a 70-question set and fingerprints that fail stale results. The model judge matched 30 labeled answers at Cohen’s kappa of 0.93 for faithfulness, 0.81 for correctness and 1.00 for behavior.</li>
+        <li>Built a release gate run by GitHub Actions: 169 offline checks, retrieval limits on a 70-question set, a 14-item prompt-injection test and fingerprints that fail stale results. The model judge matched 30 labeled answers at Cohen’s kappa of 0.93 for faithfulness, 0.81 for correctness and 1.00 for behavior.</li>
+        <li>Measured cost and speed from the 350 stored answers: a median of 2.6 seconds and about $0.0005 an answer at list price, about $0.47 for 1,000 answers. In the prompt-injection test, 10 of 14 held and 4 got through.</li>
         <li>Combined BM25, dense retrieval and exact trial-ID lookup, raising top-5 hits from 7/10 to 10/10 on difficult held-out queries. Withheld release after 5 answer evaluations exposed the same inclusion-versus-exclusion error each time, despite higher overall answer coverage.</li>
         <li>Benchmarked a single tool-calling agent against a researcher and checker using Amazon Bedrock and MLflow. The single agent solved all 20 trial-lookup tasks in each of 5 runs using 52 model calls per run, versus 19–20 correct and 85–90 calls for the pair.</li>
         <li>Ranked 26,162 trials for 75 patient profiles using BM25, biomedical embeddings and trial-specific age and sex limits. Against 35,832 expert judgments, the shortlist averaged 3.44 eligible trials in the top 10 versus 2.56 for keyword search alone.</li>
@@ -1049,7 +1050,8 @@
       <ul class="bullets">
         <li>Rebuilt validation for a 13-feature XGBoost heart-disease model with fold-specific oversampling and repeated nested cross-validation. Across 5 seeds, AUC ranged from 0.874 to 0.888, versus 0.957 on the 61-patient test split.</li>
         <li>Replaced a test-selected cutoff with an out-of-fold rule that counted 1 missed case as 3 false alarms. Recall rose from 83% to 92% (102 of 111 cases) while precision fell from 72% to 63%.</li>
-        <li>Deployed a FastAPI service on AWS Lambda (container image) and Render; both matched 20 reference predictions within 0.0001. Window-sized drift limits caught all 3 simulated shifts and cut false alerts from 76% to 0.6%.</li>
+        <li>Deployed a FastAPI service on AWS Lambda (container image) and Render; both matched 20 reference predictions within 0.0001. In a load test one laptop worker held 200 requests a second at a 95th percentile of 20 ms with no errors. Window-sized drift limits caught all 3 simulated shifts and cut false alerts from 76% to 0.6%.</li>
+        <li>Wrote 35 offline pytest checks, run by GitHub Actions on every push: 29 hold the API to 20 recorded scores, check served SHAP values against the shap library and refuse inputs outside the data dictionary, and 6 cover the load test. On AWS Lambda the API passed a 500 ms limit at 2 and 10 requests a second and failed it at 5.</li>
         <li>Estimated that people who quit smoking gained 3.27 kg more (95% CI 2.24 to 4.53), using propensity-score matching on 1,566 people. Weighting gave 3.34 kg and G-computation 3.47 kg, against a crude 2.54 kg.</li>
       </ul>
       <div class="stack"><span class="stack-label">Skills</span>Python, scikit-learn, XGBoost, TreeSHAP, imbalanced-learn, nested cross-validation, isotonic regression, causal inference, propensity-score matching, lifelines, MLflow, FastAPI, Docker, Amazon ECR, AWS Lambda, pytest, GitHub Actions</div>
