@@ -1024,7 +1024,7 @@
       <div class="project-num">Project 01</div>
       <h3>Clinical Trial Intelligence System</h3>
       <ul class="bullets">
-        <li>Deployed a LangGraph and Streamlit assistant that answers from 484 trial registry records with citations. Over 5 Amazon Bedrock runs it passed 39–41 of 50 answerable prompts, with no wrong answer and no failed refusal on 20 prompts.</li>
+        <li>Deployed a LangGraph and Streamlit assistant for clinical researchers, answering from 484 trial records with citations. Over 5 Amazon Bedrock runs it passed 39–41 of 50 answerable prompts, with no wrong answer and no failed refusal on 20 prompts.</li>
         <li>Built a release gate run by GitHub Actions: 169 offline checks, retrieval limits on a 70-question set, a 14-item prompt-injection test and fingerprints that fail stale results. The model judge matched 30 labeled answers at Cohen’s kappa of 0.93 for faithfulness, 0.81 for correctness and 1.00 for behavior.</li>
         <li>Measured cost and speed from the 350 stored answers: a median of 2.6 seconds and about $0.0005 an answer at list price, about $0.47 for 1,000 answers. In the prompt-injection test, 10 of 14 held and 4 got through.</li>
         <li>Combined BM25, dense retrieval and exact trial-ID lookup, raising top-5 hits from 7/10 to 10/10 on difficult held-out queries. Withheld release after 5 answer evaluations exposed the same inclusion-versus-exclusion error each time, despite higher overall answer coverage.</li>
@@ -1126,7 +1126,7 @@
       <div class="role">Data Scientist</div>
       <ul class="bullets">
         <li>Cut CMS Open Payments filing preparation from 2 weeks to 4 days by rebuilding field mapping, recipient validation and source-to-filing reconciliation in Python and SQL on Databricks. Kept record rejections below 0.5% in each of 4 annual filings, the last about 509,000 payments totaling $630 million.</li>
-        <li>Developed a tool-calling Amazon Bedrock agent that investigates payment filing discrepancies and retrieves ledger and registry evidence. It resolved 93 of 95 test exceptions correctly versus 86 for a local model and accepted 0 incorrect corrections.</li>
+        <li>Developed a tool-calling Amazon Bedrock agent that investigates payment discrepancies for filing analysts from ledger and registry evidence. It resolved 93 of 95 test exceptions correctly versus 86 for a local model and accepted 0 incorrect corrections.</li>
       </ul>
     </div>
 
@@ -1135,7 +1135,7 @@
       <h3>Nugget.ai</h3>
       <div class="role">Data Scientist Intern</div>
       <ul class="bullets">
-        <li>Built a written-response scoring model in Python and DuckDB SQL. On 2,604 held-out responses, a random forest trained on 20 text features cut mean error from 12.2 to 9.9 points per 100 versus length alone and raised exact rubric agreement from 46.8% to 55.1%.</li>
+        <li>Built a written-response scoring model for human raters in Python and DuckDB SQL. On 2,604 held-out responses, a random forest trained on 20 text features cut mean error from 12.2 to 9.9 points per 100 versus length alone and raised exact rubric agreement from 46.8% to 55.1%.</li>
       </ul>
     </div>
 
@@ -1144,7 +1144,7 @@
       <h3>Atos Syntel <span style="color:var(--text-muted);font-weight:400">· Client: American Express</span></h3>
       <div class="role">Data Scientist</div>
       <ul class="bullets">
-        <li>Evaluated XGBoost on a 5.1-million-transfer dataset to prioritize a fixed investigation queue, finding 582 of 956 labeled laundering transfers versus 215 with peer-group rules at 1,000 alerts per day.</li>
+        <li>Evaluated XGBoost on a 5.1-million-transfer dataset to prioritize a fixed queue for money-laundering investigators, finding 582 of 956 labeled laundering transfers versus 215 with peer-group rules at 1,000 alerts per day.</li>
         <li>Built an 8-feature, weight-of-evidence credit scorecard to decide when a loan warranted underwriter review. On 314,117 loans, the 594-point cutoff flagged 8.2% and captured 1,998 of 12,642 charge-offs but only 3% of charged-off dollars, supporting a second review before a decline.</li>
       </ul>
     </div>
@@ -1154,8 +1154,8 @@
       <h3>Atos Syntel <span style="color:var(--text-muted);font-weight:400">· Client: American Express</span></h3>
       <div class="role">Data Analyst</div>
       <ul class="bullets">
-        <li>Built a SQL card-portfolio report across 24.4 million transactions to explain monthly changes in 13 operating measures. Tested 21 controls against 19 planted defects, detected 16, and reduced report holds from 17 to 3.</li>
-        <li>Analyzed a 64,000-customer randomized email campaign in Python and R to choose a message and allocate a fixed contact budget. The stronger message increased visits by 7.66 percentage points versus no email, and a two-model uplift ranking added an estimated 7.8 visits per 1,000 eligible customers versus random targeting at 50% contact.</li>
+        <li>Built a SQL card-portfolio report for portfolio managers across 24.4 million transactions to explain monthly changes in 13 operating measures. Ran 21 controls against 19 planted defects, detected 16, and reduced report holds from 17 to 3.</li>
+        <li>Analyzed a 64,000-customer randomized email campaign in Python and R for campaign managers to choose a message and allocate a fixed contact budget. The stronger message increased visits by 7.66 percentage points versus no email, and a two-model uplift ranking added an estimated 7.8 visits per 1,000 eligible customers versus random targeting at 50% contact.</li>
       </ul>
     </div>
 
@@ -1183,6 +1183,15 @@
       <div class="edu-meta">Feb 2025</div>
       <div class="degree">Acclaim Award (3-Star)</div>
       <div class="school">Amgen · For data science delivery and cross-functional collaboration</div>
+    </div>
+  </div>
+
+  <div class="education-block reveal">
+    <h3>Certifications</h3>
+    <div class="edu-item">
+      <div class="edu-meta">Dec 2026</div>
+      <div class="degree">AWS Agentic AI Demonstrated</div>
+      <div class="school">Amazon Web Services Training and Certification</div>
     </div>
   </div>
 </section>
