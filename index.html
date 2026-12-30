@@ -1005,7 +1005,7 @@
     <div class="principle reveal">
       <div class="num">Payment Transaction Anomaly Detection</div>
       <h3>I expected one method to be enough.</h3>
-      <p>Within-specialty z-scores, IQR rules and an Isolation Forest agreed on 1,600 of 288,942 physician payment profiles and disagreed on 7,398, which gave 3 distinct review groups instead of one list.</p>
+      <p>Of 288,942 physician payment profiles, within-specialty z-scores with IQR rules and an Isolation Forest both flagged 1,600, and one of them alone flagged 7,398, which gave 3 distinct review groups instead of one list.</p>
     </div>
     <div class="principle reveal">
       <div class="num">Complaint Volume Forecast</div>
@@ -1017,7 +1017,7 @@
 
 <section id="projects">
   <div class="section-label">Projects</div>
-  <h2 class="section-title">Four public projects, each with its code and a live link.</h2>
+  <h2 class="section-title">Public projects, each with its code and a live link.</h2>
   <div class="projects-grid">
 
     <article class="project reveal">
@@ -1071,7 +1071,7 @@
       <div class="project-num">Project 03</div>
       <h3>Payment Transaction Anomaly Detection</h3>
       <ul class="bullets">
-        <li>Screened 288,942 physician payment profiles with within-specialty z-scores, IQR rules and an Isolation Forest. The methods agreed on 1,600 profiles and disagreed on 7,398 (Cohen’s kappa 0.289), giving 3 distinct review groups.</li>
+        <li>Screened 288,942 physician payment profiles with within-specialty z-scores, IQR rules and an Isolation Forest. Both methods flagged 1,600 profiles, and one of them alone flagged 7,398 (Cohen’s kappa 0.289), giving 3 distinct review groups.</li>
         <li>Rebuilt 5 physician-level payment features in PySpark from 988,821 transactions and validated them against pandas for 288,942 profiles. Payment counts and state counts matched exactly, and every physician’s total payment value matched to the cent.</li>
         <li>Reproduced 5 payment analyses in Snowflake SQL on 988,821 sampled transactions and published 2 Tableau Public views. In the sample, 4 manufacturers accounted for 59.7% of orthopedic surgery payment value.</li>
         <li>Validated name-based linkage between payment and prescribing records on 8,000 recipients, withholding provider IDs from the matcher. Jaro–Winkler similarity recovered 93.1% of true links at 98.4% precision, up from 91.0% recall with exact name-and-state matching.</li>
